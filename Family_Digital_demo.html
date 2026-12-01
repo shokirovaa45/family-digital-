@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Family Digital</title>
+<style>
+:root{--bg:#081321;--panel:#101f31;--panel2:#14263b;--gold:#d7b56d;--silver:#d9e1eb;--muted:#9eafc2}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#07111e,#10243a);color:var(--silver);font:15px Arial,sans-serif}
+header{padding:22px 18px 16px;border-bottom:1px solid #26394d;background:#091625}
+.brand{color:var(--gold);letter-spacing:2px;font-size:12px;font-weight:bold}.head{display:flex;justify-content:space-between;align-items:center;gap:12px}h1{font-size:25px;margin:8px 0 4px}.sub{color:var(--muted);font-size:13px}
+main{max-width:900px;margin:auto;padding:16px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat,.panel,.member{background:linear-gradient(145deg,#14263a,#0e1c2c);border:1px solid #263b51;border-radius:15px;padding:15px}.stat b{display:block;color:var(--gold);font-size:23px;margin-bottom:5px}.stat span{font-size:12px;color:var(--muted)}
+nav{display:flex;gap:8px;overflow:auto;padding:15px 0}.tab{white-space:nowrap;border:1px solid #30465c;background:#102238;color:#cbd6e2;padding:10px 13px;border-radius:10px}.tab.active{background:var(--gold);color:#142033;border-color:var(--gold);font-weight:bold}
+h2{font-size:18px;margin:4px 0 13px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}.member strong{display:block;font-size:16px;margin:8px 0 4px}.role{color:var(--gold);font-size:12px}.meta{font-size:13px;color:var(--muted);line-height:1.6}.avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#263c54;color:var(--gold);font-weight:bold;font-size:18px}
+.panel{margin-top:12px}.tree{text-align:center;line-height:2}.tree .node{display:inline-block;border:1px solid #53677d;border-radius:10px;padding:8px 14px;margin:5px;background:#15283e}.gold{color:var(--gold)}.achievement{border-left:3px solid var(--gold);padding:9px 12px;margin:8px 0;background:#13263a;border-radius:6px}
+input,select{width:100%;padding:11px;border-radius:9px;border:1px solid #40546a;background:#091827;color:white;margin:5px 0 10px}button.action{background:var(--gold);border:0;color:#142033;padding:11px 14px;border-radius:9px;font-weight:bold}
+footer{text-align:center;color:#73869b;padding:25px 10px;font-size:11px}
+.hidden{display:none}.notice{font-size:12px;color:#9fb0c2;margin-top:10px}
+</style>
+</head>
+<body>
+<header><div class="head"><div><div class="brand">PREMIUM FAMILY MANAGEMENT</div><h1>Family Digital</h1><div class="sub">Oilangiz tarixi, yutuqlari va kelajagi — yagona raqamli makonda</div></div><div class="gold">✦ FD</div></div></header>
+<main>
+<div class="stats"><div class="stat"><b id="count">4</b><span>Oila a’zolari</span></div><div class="stat"><b>12</b><span>Oilaviy yutuqlar</span></div><div class="stat"><b>6</b><span>Muhim sanalar</span></div></div>
+<nav>
+<button class="tab active" data-page="home">Bosh sahifa</button><button class="tab" data-page="members">Oila a’zolari</button><button class="tab" data-page="tree">Shajara</button><button class="tab" data-page="wins">Yutuqlar</button><button class="tab" data-page="calendar">Kalendar</button><button class="tab" data-page="admin">Admin panel</button>
+</nav>
+<section id="home" class="page">
+<div class="panel"><h2>Oilaviy raqamli makon</h2><p class="meta">Family Digital oiladagi har bir a’zoning shaxsiy ma’lumotlari, ta’limi, faoliyati, qiziqishlari, maqsadlari va yutuqlarini bir joyda jamlaydi.</p><p class="gold">“Har bir oila — o‘z tarixiga ega. Uni raqamli saqlaylik.”</p></div>
+<div class="grid" style="margin-top:10px"><div class="panel"><h2>Shaxsiy profillar</h2><div class="meta">Ism, tug‘ilgan sana, ta’lim, ish joyi, qiziqish va maqsadlar.</div></div><div class="panel"><h2>Oilaviy xotira</h2><div class="meta">Muhim voqealar, suratlar va esdaliklarni jamlash.</div></div><div class="panel"><h2>Umumiy boshqaruv</h2><div class="meta">Admin panel orqali ma’lumotlarni yangilash va tartibga solish.</div></div></div>
+</section>
+<section id="members" class="page hidden"><h2>Oila a’zolari</h2><div id="memberList" class="grid"></div></section>
+<section id="tree" class="page hidden"><div class="panel"><h2>Oilaviy shajara</h2><div class="tree"><div class="node">Anvar Karimov<br><small class="gold">Oila boshlig‘i</small></div><div>│</div><div class="node">Malika Karimova<br><small class="gold">Ona</small></div><div>┌────────┴────────┐</div><div class="node">Aziz Karimov<br><small>Farzand</small></div><div class="node">Madina Karimova<br><small>Farzand</small></div></div></div></section>
+<section id="wins" class="page hidden"><div class="panel"><h2>Oilaviy yutuqlar</h2><div class="achievement"><b>Aziz Karimov</b><div class="meta">Fan olimpiadasi — faxrli ishtirok</div></div><div class="achievement"><b>Madina Karimova</b><div class="meta">Maktab tanlovi — 1-o‘rin</div></div><div class="achievement"><b>Malika Karimova</b><div class="meta">Ta’lim sohasidagi mehnat faoliyati</div></div></div></section>
+<section id="calendar" class="page hidden"><div class="panel"><h2>Oilaviy kalendar</h2><div class="achievement"><b>15-may</b><div class="meta">Xalqaro oila kuni</div></div><div class="achievement"><b>Oilaviy tadbirlar</b><div class="meta">Tug‘ilgan kunlar, bayramlar va muhim sanalarni rejalashtirish uchun bo‘lim.</div></div></div></section>
+<section id="admin" class="page hidden"><div class="panel"><h2>Admin panel — demo</h2><p class="meta">Oila boshlig‘i a’zolar ro‘yxatini boshqarishi mumkin. Quyidagi forma namoyish uchun ishlaydi.</p><label class="meta">Ism va familiya</label><input id="newName" placeholder="Masalan: Dilnoza Karimova"><label class="meta">Oiladagi o‘rni</label><input id="newRole" placeholder="Masalan: Farzand"><label class="meta">Yoshi</label><input id="newAge" type="number" placeholder="Masalan: 12"><button class="action" onclick="addMember()">+ A’zo qo‘shish</button><div class="notice" id="msg">Demo ma’lumotlari shu sahifa ochiq turgan paytda saqlanadi; bu versiya serverga ulanmagan.</div></div></section>
+<footer>FAMILY DIGITAL · DEMO TAQDIMOT VERSIYASI</footer>
+</main>
+<script>
+let members=[{name:"Anvar Karimov",role:"Oila boshlig‘i",age:"51",detail:"Tadbirkor"},{name:"Malika Karimova",role:"Ona",age:"46",detail:"O‘qituvchi"},{name:"Aziz Karimov",role:"Farzand",age:"17",detail:"11-sinf o‘quvchisi"},{name:"Madina Karimova",role:"Farzand",age:"14",detail:"8-sinf o‘quvchisi"}];
+function render(){document.getElementById('count').textContent=members.length;document.getElementById('memberList').innerHTML=members.map(m=>`<div class="member"><div class="avatar">${m.name.split(' ').map(x=>x[0]).slice(0,2).join('')}</div><strong>${m.name}</strong><div class="role">${m.role}</div><div class="meta">${m.age} yosh · ${m.detail||'Ma’lumot kiritilmagan'}</div></div>`).join('')}
+function addMember(){let n=document.getElementById('newName').value.trim(),r=document.getElementById('newRole').value.trim(),a=document.getElementById('newAge').value;if(!n||!r||!a){document.getElementById('msg').textContent='Iltimos, barcha maydonlarni to‘ldiring.';return}members.push({name:n,role:r,age:a,detail:'Yangi qo‘shilgan a’zo'});render();document.getElementById('newName').value='';document.getElementById('newRole').value='';document.getElementById('newAge').value='';document.getElementById('msg').textContent='A’zo demo ro‘yxatiga qo‘shildi.'}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('.page').forEach(x=>x.classList.add('hidden'));document.getElementById(b.dataset.page).classList.remove('hidden')}));render();
+</script>
+</body></html>
